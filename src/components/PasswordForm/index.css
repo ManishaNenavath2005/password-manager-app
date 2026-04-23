@@ -1,0 +1,11 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

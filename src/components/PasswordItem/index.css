@@ -1,0 +1,49 @@
+.password-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #9ba9eb;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+/* Circle */
+.initial-circle {
+  width: 40px;
+  height: 40px;
+  background-color: #f59e0b;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* Details */
+.details {
+  flex-grow: 1;
+  margin-left: 15px;
+}
+
+.text {
+  margin: 2px 0;
+  font-size: 14px;
+}
+
+/* Stars */
+.stars-img {
+  width: 80px;
+}
+
+/* Delete */
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-btn img {
+  width: 20px;
+}
